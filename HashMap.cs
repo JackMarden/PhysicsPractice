@@ -51,4 +51,22 @@ class HashMap
         }
         current.next = n;
     }
+
+    public PhysicsProblem Get(int id)
+    {
+        int index = Hash(id);
+        Node current = buckets[index];
+
+        while (current != null)
+        {
+            if (current.data.id == id)
+            {
+                return current.data;
+            }
+            current = current.next;
+        }
+
+        // looked through the whole chain, it's not here
+        return null;
+    }
 }

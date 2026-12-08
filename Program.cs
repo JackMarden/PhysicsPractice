@@ -15,5 +15,19 @@ class Program
         map.Insert(new PhysicsProblem(101, "duplicate test", "test"));
 
         Console.WriteLine("done inserting");
+
+        // 106 is 2nd in the chain so this checks get actually walks it
+        PhysicsProblem p = map.Get(106);
+        if (p != null)
+        {
+            Console.WriteLine(p.id + ": " + p.question + " -> " + p.answer);
+        }
+
+        // 999 isn't a thing, should come back null
+        PhysicsProblem p2 = map.Get(999);
+        if (p2 == null)
+        {
+            Console.WriteLine("No problem with ID 999");
+        }
     }
 }
