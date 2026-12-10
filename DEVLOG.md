@@ -21,3 +21,12 @@ Added the 10 physics questions with IDs 101 to 110.
 Each bucket ends up with 2 so every one has a collision.
 Printed them all back with Get in a loop to check.
 Kept the duplicate 101 test and the 999 test.
+
+## Step 5
+Final testing. Ran it with dotnet run. All 10 questions
+come back from Get, each bucket has 2 IDs (like 101 and
+106 in bucket 1), the duplicate 101 gets rejected and the
+original stays, and 999 returns null. Rechecked all the
+answers with g = 9.8. No bugs found. Only change was
+rewording the house question so it says the ball clears
+the front edge of the roof.

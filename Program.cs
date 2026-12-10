@@ -18,7 +18,7 @@ class Program
         map.Insert(new PhysicsProblem(106, "A ball is dropped from a window and caught 19.6 m below. How long does it fall and how fast is it going when caught?", "2 s, 19.6 m/s"));
         map.Insert(new PhysicsProblem(107, "A ball rolls off a 4.9 m high ledge at 3 m/s horizontally. How far from the base does it land?", "3 m (it falls for 1 s)"));
         map.Insert(new PhysicsProblem(108, "A ball is launched from the ground at 19.6 m/s at 30 degrees above horizontal. How long is it in the air and how far away does it land?", "2 s, about 33.9 m"));
-        map.Insert(new PhysicsProblem(109, "You throw a ball from the ground at 20 m/s at 53 degrees (sin 53 = 0.8, cos 53 = 0.6) toward a flat roofed house that is 6 m tall and 6 m wide. The front wall is 12 m away. How high off the ground is the ball when it passes the front wall and when it passes the back wall, and does it make it over the whole house?", "11.1 m at the front, about 13.0 m at the back, yes it clears the whole house"));
+        map.Insert(new PhysicsProblem(109, "You throw a ball from the ground at 20 m/s at 53 degrees (sin 53 = 0.8, cos 53 = 0.6) toward a house with a flat roof that is 6 m high. The front edge of the roof is 12 m away and the back edge is 18 m away. How high off the ground is the ball when it passes over each edge, and does it clear the roof?", "11.1 m over the front edge (clears it by 5.1 m), about 13.0 m over the back edge, so yes it clears the roof"));
         map.Insert(new PhysicsProblem(110, "An elevator starts from rest, accelerates at 2 m/s^2 for 2 s, moves at constant velocity for 5 s, then slows to rest in 2 s. How far does it travel in total?", "28 m (4 m + 20 m + 4 m)"));
 
         // 101 again on purpose, should get yelled at
