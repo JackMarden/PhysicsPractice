@@ -30,3 +30,9 @@ original stays, and 999 returns null. Rechecked all the
 answers with g = 9.8. No bugs found. Only change was
 rewording the house question so it says the ball clears
 the front edge of the roof.
+
+## Step 6
+Finished the README. Added how to run it, how the hash
+map works, which IDs land in which bucket, the list of
+question topics, and what the output looks like. No code
+changes.
