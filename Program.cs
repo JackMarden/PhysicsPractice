@@ -5,21 +5,29 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("Physics Practice");
+        Console.WriteLine("For all problems: g = 9.8 m/s^2, acceleration is constant in each stage, ignore air resistance");
 
         HashMap map = new HashMap();
 
-        // 101 and 106 both land in bucket 1 so this should collide
-        // then the 2nd 101 should get yelled at
-        map.Insert(new PhysicsProblem(101, "What is the unit of force?", "Newton"));
-        map.Insert(new PhysicsProblem(106, "What is the unit of energy?", "Joule"));
+        // the 10 questions. 2 per bucket since 101-110 with % 5
+        map.Insert(new PhysicsProblem(101, "A car starts at x = 0 and drives at a constant 5 m/s. Where is it after 4 s?", "x = 20 m"));
+        map.Insert(new PhysicsProblem(102, "Car A drives at a constant 10 m/s. Car B starts from rest at the same spot and accelerates at 2 m/s^2. How long until B catches A?", "10 s (both are at 100 m)"));
+        map.Insert(new PhysicsProblem(103, "A car speeds up from 4 m/s to 20 m/s in 8 s. What is its acceleration?", "2 m/s^2"));
+        map.Insert(new PhysicsProblem(104, "A bike moving at 3 m/s accelerates at 2 m/s^2 for 5 s. How far does it go in that time?", "40 m"));
+        map.Insert(new PhysicsProblem(105, "A ball is thrown straight up at 19.6 m/s. What is its maximum height?", "19.6 m"));
+        map.Insert(new PhysicsProblem(106, "A ball is dropped from a window and caught 19.6 m below. How long does it fall and how fast is it going when caught?", "2 s, 19.6 m/s"));
+        map.Insert(new PhysicsProblem(107, "A ball rolls off a 4.9 m high ledge at 3 m/s horizontally. How far from the base does it land?", "3 m (it falls for 1 s)"));
+        map.Insert(new PhysicsProblem(108, "A ball is launched from the ground at 19.6 m/s at 30 degrees above horizontal. How long is it in the air and how far away does it land?", "2 s, about 33.9 m"));
+        map.Insert(new PhysicsProblem(109, "You throw a ball from the ground at 20 m/s at 53 degrees (sin 53 = 0.8, cos 53 = 0.6) toward a flat roofed house that is 6 m tall and 6 m wide. The front wall is 12 m away. How high off the ground is the ball when it passes the front wall and when it passes the back wall, and does it make it over the whole house?", "11.1 m at the front, about 13.0 m at the back, yes it clears the whole house"));
+        map.Insert(new PhysicsProblem(110, "An elevator starts from rest, accelerates at 2 m/s^2 for 2 s, moves at constant velocity for 5 s, then slows to rest in 2 s. How far does it travel in total?", "28 m (4 m + 20 m + 4 m)"));
+
+        // 101 again on purpose, should get yelled at
         map.Insert(new PhysicsProblem(101, "duplicate test", "test"));
 
-        Console.WriteLine("done inserting");
-
-        // 106 is 2nd in the chain so this checks get actually walks it
-        PhysicsProblem p = map.Get(106);
-        if (p != null)
+        // print them all back out with get to make sure nothing got lost
+        for (int i = 101; i <= 110; i++)
         {
+            PhysicsProblem p = map.Get(i);
             Console.WriteLine(p.id + ": " + p.question + " -> " + p.answer);
         }
 
