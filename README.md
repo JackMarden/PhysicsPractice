@@ -30,6 +30,13 @@ Since the IDs are 101 to 110, every bucket ends up with 2 questions:
 | 3 | 103, 108 |
 | 4 | 104, 109 |
 
+## Time complexity
+
+- `Insert` and `Get` are O(1) in the best case, when the bucket is empty or the ID is first in its list.
+- Both are O(n) in the worst case because they have to walk down the linked list.
+- There are only 5 fixed buckets, so the lists keep getting longer as more questions are added.
+- Space complexity is O(n), one node per question.
+
 ## The questions
 
 All 10 are 1D and 2D kinematics and they go from easy to hard. They assume g = 9.8 m/s^2, acceleration is constant in each stage, and no air resistance. The questions and answers are hardcoded, the program doesn't solve anything.

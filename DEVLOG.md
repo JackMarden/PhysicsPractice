@@ -27,9 +27,10 @@ Final testing. Ran it with dotnet run. All 10 questions
 come back from Get, each bucket has 2 IDs (like 101 and
 106 in bucket 1), the duplicate 101 gets rejected and the
 original stays, and 999 returns null. Rechecked all the
-answers with g = 9.8. No bugs found. Only change was
-rewording the house question so it says the ball clears
-the front edge of the roof.
+answers with g = 9.8. No bugs found. Changes: reworded
+the house question so it checks both the front and back
+edges of the roof, and added the physics assumptions
+(g = 9.8, constant acceleration, no air resistance).
 
 ## Step 6
 Finished the README. Added how to run it, how the hash
